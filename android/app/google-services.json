@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677545971665",
+    "project_id": "tecspine-auth",
+    "storage_bucket": "tecspine-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677545971665:android:67863e56d4b17de7835af0",
+        "android_client_info": {
+          "package_name": "com.example.firebase_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUJKzcFuqlsjOt1m7MEnh_8-dRRYKkoD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

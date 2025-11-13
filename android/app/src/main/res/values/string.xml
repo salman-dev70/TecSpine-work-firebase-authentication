@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Firebase Auth</string>
+    <string name="facebook_app_id">1822832888596313</string>
+      <string name="facebook_client_token">238ca3d72a83348a54a477bf43026892</string>
+    <string name="fb_login_protocol_scheme">fb1822832888596313s</string>
+</resources>
